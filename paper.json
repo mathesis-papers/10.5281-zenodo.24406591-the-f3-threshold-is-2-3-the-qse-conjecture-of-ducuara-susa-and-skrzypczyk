@@ -28,9 +28,9 @@
         "name": "Wenlin Zhang"
       }
     ],
-    "concept_doi": null,
+    "concept_doi": "10.5281/zenodo.24406591",
     "current_version": 3,
-    "doi": null,
+    "doi": "10.5281/zenodo.24406592",
     "lean_source": {
       "revision": "5a1fca9e717166d9d52651194f897dda2b9ff37f",
       "url": "https://github.com/the-omega-institute/trureturing/blob/5a1fca9e717166d9d52651194f897dda2b9ff37f/D5/S3/Quantum/Contextuality/SteeringEllipsoidFThreeThreshold.lean"

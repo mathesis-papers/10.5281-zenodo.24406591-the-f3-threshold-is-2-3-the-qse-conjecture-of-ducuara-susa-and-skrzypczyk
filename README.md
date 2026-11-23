@@ -5,13 +5,15 @@
 Extending the canonical-state bounds of Milne et al. (2014) and Morelli et al. (2023) and the filtering examples of Mukherjee, Patro and Ganguly (2021), we prove the F3 part of the QSE conjecture of Ducuara, Susa and Skrzypczyk (2024), arXiv:2406.03945v1, Section II, p. 3, by establishing F3(rho) <= max(sqrt(3(1-c_B)), 1) for every two-qubit state, where c_B is the length of Bob's steering-ellipsoid centre. Every 0 <= c_B < 2/3 occurs for a state with F3 > 1, so the exact violation threshold is 2/3, rather than the reported numerical estimate 0.66. The bound follows from a purity estimate after marginal whitening and three positive spin-flip overlaps. It makes the one-sided filtering criterion of their Result 2 unconditional at the corrected threshold. We determine the full one-sided optimum for their quasi-distillable family, certify their other two example families, and derive the sharp companion CHSH and fully entangled fraction bounds conjectured by Milne et al. (2014), Section V, Conjectures 1-2.
 
 - PDF: [frozen public file](paper.pdf)
+- DOI: [https://doi.org/10.5281/zenodo.24406592](https://doi.org/10.5281/zenodo.24406592)
+- Concept DOI: [https://doi.org/10.5281/zenodo.24406591](https://doi.org/10.5281/zenodo.24406591)
 - License: CC-BY-4.0
 - Version: 3
 - Mathesis record: [ducuara-susa-skrzypczyk-2024-f3-steering-ellipsoid-threshold](https://mathesis-omega-research.apps.chrono-ai.fun/papers/ducuara-susa-skrzypczyk-2024-f3-steering-ellipsoid-threshold?version=3)
 
 ## How to cite
 
-Haobo Ma, Wenlin Zhang (2026). The F3 threshold is 2/3: the QSE conjecture of Ducuara, Susa and Skrzypczyk (arXiv:2406.03945v1, Section II, p. 3) and extensions of Milne et al. (2014), Mukherjee, Patro and Ganguly (2021), and Morelli et al. (2023). Mathesis, version 3. https://mathesis-omega-research.apps.chrono-ai.fun/papers/ducuara-susa-skrzypczyk-2024-f3-steering-ellipsoid-threshold?version=3
+Haobo Ma, Wenlin Zhang (2026). The F3 threshold is 2/3: the QSE conjecture of Ducuara, Susa and Skrzypczyk (arXiv:2406.03945v1, Section II, p. 3) and extensions of Milne et al. (2014), Mukherjee, Patro and Ganguly (2021), and Morelli et al. (2023). Mathesis, version 3. https://doi.org/10.5281/zenodo.24406592
 
 ## Statement progress
 
