@@ -1,0 +1,99 @@
+{
+  "coverage": {
+    "all_parameter_statements": "written proofs in note.tex",
+    "finite_checks": "the exact identities and ranges listed above",
+    "formal_declarations": {
+      "SteeringEllipsoidCHSH.result": "universal CHSH bound with sharp fixed-centre supremum, Alice centre, beta=2B",
+      "SteeringEllipsoidFThreeThreshold.result": "universal F3 bound and violating witnesses below 2/3, Bob centre",
+      "SteeringEllipsoidFullyEntangledFraction.result": "universal fully entangled fraction bound with attaining witnesses, Alice centre"
+    }
+  },
+  "decimal_cutoff_witness": {
+    "D": "20999/90000",
+    "F3_squared": "21008/20999",
+    "centre": "199/300",
+    "s": "20099/20999"
+  },
+  "density_matrix_examples": {
+    "bounds": [
+      "affine purity bound",
+      "centre-only F3 bound"
+    ],
+    "construction": "64 normalized complex rational Gram matrices and 6 named endpoint controls",
+    "count": 70,
+    "pure_Alice_marginal_controls": 3,
+    "ranks": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "seed": 20261105,
+    "with_F3_above_one": 27
+  },
+  "general_complex_filter_checks": 24,
+  "one_sided_optimality_grid_pairs": 6394,
+  "quasi_distillable_grid": {
+    "arithmetic": "exact rational",
+    "filter_parameters": 46,
+    "mixing_parameters": 279,
+    "pairs": 12834
+  },
+  "status": "pass",
+  "symbolic_check_count": 38,
+  "symbolic_checks": [
+    "Bloch purity difference",
+    "Spin-flip identity direction 1",
+    "Spin-flip identity direction 2",
+    "Spin-flip identity direction 3",
+    "Spin-flip identity direction 4",
+    "Two-qubit determinant polarization",
+    "Diagonal-filter purity scaling",
+    "Witness normalization",
+    "Witness Alice marginal",
+    "Witness Bob marginal",
+    "Witness correlation matrix",
+    "Witness centre numerator",
+    "Witness positive rank-one block",
+    "Threshold-energy identity",
+    "Balanced-frame orthonormality",
+    "Balanced-frame energy 1",
+    "Balanced-frame energy 2",
+    "Balanced-frame energy 3",
+    "Quasi-distillable Alice marginal",
+    "Quasi-distillable symmetry",
+    "Quasi-distillable correlation matrix",
+    "Quasi-distillable centre",
+    "One-sided filter normalization",
+    "One-sided filtered energy",
+    "One-sided limiting value",
+    "Two-sided effective mixing parameter",
+    "Two-sided limiting squared value",
+    "Quasi-distillable full one-sided optimum",
+    "One-sided optimum square remainder",
+    "Optimal filter upper endpoint",
+    "Quasi-distillable CHSH transition identity",
+    "Off-axis coefficient in one-sided optimum",
+    "Fully entangled fraction sharpness coherence",
+    "Fully entangled fraction sharpness overlap",
+    "Asymmetric family isotropic orbit",
+    "Symmetric family equal marginals",
+    "Symmetric family centre numerator",
+    "Symmetric normal-form violation condition"
+  ],
+  "symmetric_hidden_violation_witness": {
+    "centres": "297/400",
+    "cos_2theta": "99/100",
+    "mixing": "1/4",
+    "squared_gap": "110232319/102400000000"
+  },
+  "threshold_parameters": {
+    "arithmetic": "exact rational",
+    "count": 2925,
+    "denominators": [
+      1,
+      120
+    ],
+    "range": "0 <= t < 2/3"
+  }
+}

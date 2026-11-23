@@ -1,0 +1,759 @@
+\documentclass[11pt]{article}
+\usepackage[a4paper,margin=27mm]{geometry}
+\usepackage{amsmath,amssymb,amsthm,booktabs,array}
+\usepackage{longtable}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage[colorlinks=true,allcolors=blue,breaklinks=true]{hyperref}
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{corollary}[theorem]{Corollary}
+\newcommand{\tr}{\operatorname{tr}}
+\newcommand{\F}{\mathrm F_3}
+\newcommand{\HF}[1]{\mathrm{HF}_{3#1}}
+\newcommand{\id}{I}
+\newcommand{\R}{\mathbb R}
+\newcommand{\C}{\mathbb C}
+\title{The $\mathrm F_3$ threshold is $2/3$:\\
+\large the QSE conjecture of Ducuara, Susa and Skrzypczyk\\
+\large (arXiv:2406.03945v1, Section II, p.~3)\\
+\large and extensions of Milne et al. (2014)\\
+\large Mukherjee, Patro and Ganguly (2021),\\
+\large and Morelli et al. (2023)}
+\author{Haobo Ma\\\small ChronoAI Pte Ltd, Singapore
+\and Wenlin Zhang\\\small National University of Singapore\\
+\small ChronoAI Pte Ltd, Singapore}
+\date{6 November 2026}
+\hypersetup{pdftitle={The F3 threshold is 2/3},pdfauthor={Haobo Ma; Wenlin Zhang}}
+\begin{document}
+\maketitle
+\begin{abstract}
+Extending the canonical-state bounds of Milne et al. (2014)
+and Morelli et al. (2023)
+and the filtering examples of Mukherjee, Patro and Ganguly (2021),
+we prove the $\mathrm F_3$ part of the QSE conjecture of
+Ducuara, Susa and Skrzypczyk (2024), arXiv:2406.03945v1,
+Section II, p.~3, by establishing
+$\F(\rho)\leq\max\{\sqrt{3(1-c_B)},1\}$ for every two-qubit state,
+where $c_B$ is the length of Bob's steering-ellipsoid centre.
+Every $0\leq c_B<2/3$ occurs for a state with $\F>1$, so the exact
+violation threshold is $2/3$, rather than the reported numerical estimate
+$0.66$. The bound follows from a purity estimate after marginal
+whitening and three positive spin-flip overlaps. It makes the one-sided
+filtering criterion of their Result~2 unconditional at the corrected
+threshold. We determine the full one-sided optimum for their
+quasi-distillable family, certify their other two example families,
+and derive the sharp companion CHSH and fully entangled fraction
+bounds conjectured by Milne et al. (2014), Section V, Conjectures 1--2.
+\end{abstract}
+\noindent\small Licensed under Creative Commons Attribution 4.0
+International (CC BY 4.0).\normalsize
+
+\section{The question and the statement}
+Ducuara, Susa and Skrzypczyk~\cite{DSS} conjectured a centre-only
+upper bound for the three-setting steering quantity and estimated its
+impossibility threshold numerically. We prove such a bound and determine
+the threshold exactly. The posing passage is the QSE conjecture and the
+paragraph following it in Section II, p.~3 of arXiv:2406.03945v1;
+the filtering application is Result~2 in Section III.C, p.~6.
+The source calls the statement a ``QSE conjecture'' and specifies
+``upper bounded by functions''; it does not propose our particular
+formula. Thus the centre-only bound is a proved conjecture, while
+determining an admissible formula answers a research question.
+Their CHSH question extends the conjecture of Milne et al.~\cite{Milne};
+both companion conjectures follow from the same estimates below.
+Milne et al., Theorems~1 and~3, already proved CHSH and fully entangled
+fraction bounds for canonical states. The companion corollary below
+extends those domains to all two-qubit states.
+Their canonical fully entangled fraction bound is
+$(1+\sqrt{1-c})^2/4$, whereas the general-state bound below is
+$1-c/2$. The canonical spectral estimate also follows from
+Bravyi's compatibility theorem~\cite{Bravyi} (2003), and the
+purity estimate is a specialization of Morelli et al.~\cite{Morelli}
+(2023), Theorem~1. Both are reproved below.
+
+Xing and Yang~\cite{XingYang} (2026) study QSE-volume bounds for
+entanglement and Bell nonlocality of arbitrary two-qubit states.
+Their full text is unavailable for comparison. The exact unresolved
+overlap is whether their results also imply the centre-only CHSH or
+fully entangled fraction bounds below, or a filtering inequality
+that yields the $\F$ bound or the one-sided optima. We credit this
+related work without asserting novelty relative to it; the statements
+below have self-contained proofs.
+The full proceedings text of Wollmann et al.~\cite{Wollmann}
+(2019) is likewise unavailable; whether it contains an analytic
+one-sided $\F$ optimization covering our mixture remains unresolved.
+
+Write a two-qubit density matrix in Bloch form as
+\begin{equation}\label{eq:bloch}
+ \rho=\frac14\left(\id\otimes\id+
+  (a\cdot\sigma)\otimes\id+\id\otimes(b\cdot\sigma)
+  +\sum_{i,j=1}^3 T_{ij}\sigma_i\otimes\sigma_j\right),
+ \qquad E=\|T\|_F^2.
+\end{equation}
+Here $a,b\in\R^3$, $T\in\R^{3\times3}$ and the $\sigma_i$ are Pauli
+matrices. Positivity and $\tr\rho=1$ are assumed throughout.
+Following Eq.~(4) of~\cite{DSS} and the steering-ellipsoid
+formalism~\cite{Jevtic}, set
+\begin{equation}\label{eq:centre}
+ c_B=\left|\frac{b-T^{\mathsf T}a}{1-|a|^2}\right|
+ \quad (|a|<1),\qquad c_B=|b|\quad (|a|=1).
+\end{equation}
+The latter case is a product state: a pure marginal has one-dimensional
+support, so $\rho=\rho_A\otimes\rho_B$. Its steering ellipsoid is the
+singleton with Bloch vector $b$. In particular $0\leq c_B\leq1$.
+Alice's centre $c_A$ is defined by exchanging $a,b$ and transposing $T$.
+
+We use the optimized quantity in Eq.~(3) of~\cite{DSS}:
+\begin{equation}\label{eq:fthree}
+ \F(\rho)=\max_{\substack{|\alpha_i|=1\\
+                  \beta_i\cdot\beta_j=\delta_{ij}}}
+ \frac1{\sqrt3}\left|\sum_{i=1}^3\alpha_i^{\mathsf T}T\beta_i\right|
+ =\sqrt E.
+\end{equation}
+Thus Bob's orthonormal measurement frame, as well as Alice's directions,
+is optimized. This is the rotationally optimized three-setting
+quantity of Costa and Angelo~\cite{Costa}. With a prescribed fixed Bob
+frame the maximum can be smaller; the upper bound below still holds.
+For completeness, Cauchy--Schwarz gives the upper bound $\sqrt E$ in
+\eqref{eq:fthree}. To attain it, put $Q=T^{\mathsf T}T$. Its Rayleigh
+quotient takes the value $\tr Q/3$ on a unit vector $\beta_1$. The
+compression to $\beta_1^\perp$ has trace $2\tr Q/3$, so its Rayleigh
+quotient takes $\tr Q/3$ on a unit vector $\beta_2$. The remaining
+orthogonal unit vector $\beta_3$ has the same value by the trace identity.
+For $E>0$, choose $\alpha_i=T\beta_i/\sqrt{E/3}$. For $E=0$ all
+correlations vanish. The maximum exists because the setting space is
+compact. Violation of this steering inequality means $\F>1$;
+$\F\leq1$ is not a claim of unsteerability for all measurements.
+
+\begin{theorem}\label{thm:main}
+Every two-qubit density matrix satisfies
+\begin{equation}\label{eq:bound}
+ \F(\rho)\leq\max\{\sqrt{3(1-c_B)},1\}.
+\end{equation}
+For every real $0\leq t<2/3$ there is a two-qubit density matrix with
+$c_B=t$ and $\F>1$. Consequently the centre lengths supporting a
+violation are exactly $[0,2/3)$.
+\end{theorem}
+
+\section{Purity and the centre-only bound}
+Let $\Delta_B(X)=\tr X^2-\tr(\tr_A X)^2$ for a Hermitian two-qubit
+matrix $X$, including matrices of arbitrary trace.
+The key estimate is
+\begin{equation}\label{eq:delta}
+ \Delta_B(\rho)\leq (1-|a|^2)(1/2-c_B).
+\end{equation}
+We give the details, including the singular-marginal case.
+
+The spectral assertion in the next lemma is an immediate consequence
+of Bravyi~\cite{Bravyi}, arXiv:quant-ph/0301014v2, Eq.~(2), p.~3:
+if $\lambda_1\geq\cdots\geq\lambda_4$ are the global eigenvalues,
+then $\lambda_2-\lambda_4\geq c/2$, giving
+$\lambda_1\leq1-c/2-\lambda_3-2\lambda_4\leq1-c/2$.
+The purity assertion is Morelli et al.~\cite{Morelli},
+arXiv:2303.11400v1, Theorem~1, Eq.~(1), pp.~1--2
+(v2, Theorem~1, Eq.~(4), p.~2), specialized to $a=0$.
+The proof below also uses their leading-eigenvector/remainder method.
+\begin{lemma}\label{lem:canonical}
+If $\eta$ is a density matrix with $\eta_A=\id/2$ and Bob Bloch vector
+of length $c$, then $\eta\leq(1-c/2)\id_4$ and
+$\Delta_B(\eta)\leq1/2-c$.
+\end{lemma}
+\begin{proof}
+Let $\lambda$ be an eigenvalue of $\eta$ with unit eigenvector $\psi$,
+and let $R=\eta-\lambda|\psi\rangle\langle\psi|\geq0$.
+The two marginals of $|\psi\rangle\langle\psi|$ have Bloch vectors
+$u,v$ of equal length $r$, by the Schmidt decomposition. Since $R_A$
+has trace $1-\lambda$ and Bloch vector $-\lambda u$, its positivity
+gives $\lambda r\leq1-\lambda$. The subnormalized Bloch vector of
+$R_B$ has length at most $1-\lambda$ as well. Therefore
+$c\leq\lambda r+1-\lambda\leq2(1-\lambda)$, and every eigenvalue
+of $\eta$ is at most $L=1-c/2\geq1/2$.
+
+For nonnegative eigenvalues summing to one and bounded by $L$, their
+squares sum to at most $L^2+(1-L)^2$. Indeed, if the largest eigenvalue
+$q$ is at most $1/2$, the sum is at most $1/2$. Otherwise the remaining
+squares sum to at most $(1-q)^2$, and $q^2+(1-q)^2$ is increasing
+on $[1/2,L]$. Finally
+\[
+ \Delta_B(\eta)\leq
+ (1-c/2)^2+(c/2)^2-\frac{1+c^2}{2}=\frac12-c.
+\]
+\end{proof}
+
+To pass to a general marginal, the qubit determinant identity gives
+\begin{equation}\label{eq:scaling}
+ \Delta_B\big((G\otimes\id)X(G^\dagger\otimes\id)\big)
+       =|\det G|^2\Delta_B(X).
+\end{equation}
+Here is an algebraic derivation. Write $X$ in Bob-indexed blocks
+$X_{jk}$, each a $2\times2$ matrix on Alice. Then
+\[
+ \Delta_B(X)=\sum_{j,k}\left[
+ \tr(X_{jk}X_{kj})-\tr X_{jk}\,\tr X_{kj}\right].
+\]
+For any two $2\times2$ matrices $A,B$,
+$\tr(AB)-\tr A\tr B=\det A+\det B-\det(A+B)$, as follows by
+expanding their four entries. Replacing each block by $GX_{jk}G^\dagger$
+multiplies each determinant by $|\det G|^2$, proving~\eqref{eq:scaling}.
+
+If $|a|<1$, put
+$F=(2\rho_A)^{-1/2}$ and $\eta=(F\otimes\id)\rho(F\otimes\id)$.
+This is a density matrix with $\eta_A=\id/2$.
+Its Bob vector is $(b-T^{\mathsf T}a)/(1-|a|^2)$: after a unitary
+rotation placing $a$ on the third axis, $F$ has diagonal entries
+$(1+|a|)^{-1/2},(1-|a|)^{-1/2}$, and tracing the two diagonal
+Alice blocks gives this formula. Taking $G=F^{-1}$ in
+\eqref{eq:scaling} gives $|\det G|^2=\det(2\rho_A)=1-|a|^2$.
+Lemma~\ref{lem:canonical} now proves~\eqref{eq:delta}.
+If $|a|=1$, the product-state description gives
+$\Delta_B(\rho)=0$, so~\eqref{eq:delta} holds there too.
+
+For a real unit vector $n$, define
+\[
+ U_n=((n\cdot\sigma)\sigma_y)\otimes\sigma_y,
+ \qquad \widetilde\rho_n=U_n\rho^{\mathsf T}U_n^\dagger.
+\]
+Both $\rho$ and $\widetilde\rho_n$ are positive, hence
+$\tr(\rho\widetilde\rho_n)\geq0$.
+The Pauli relations give
+$\sigma_y\sigma_j^{\mathsf T}\sigma_y=-\sigma_j$ and
+$(n\cdot\sigma)(v\cdot\sigma)(n\cdot\sigma)
+=(2n(n\cdot v)-v)\cdot\sigma$. In the Bloch expansion the transformed
+vectors and matrix are $a-2n(n\cdot a),-b,-T+2nn^{\mathsf T}T$.
+Pauli trace orthogonality therefore gives
+\[
+ 4\tr(\rho\widetilde\rho_n)
+ =1+|a|^2-2(a\cdot n)^2-|b|^2-E+2|T^{\mathsf T}n|^2.
+\]
+Since $4\Delta_B(\rho)=E-1+|a|^2-|b|^2$, this is equivalently
+\begin{equation}\label{eq:flip}
+ E-|T^{\mathsf T}n|^2+(a\cdot n)^2
+       +2\tr(\rho\widetilde\rho_n)=1+2\Delta_B(\rho).
+\end{equation}
+Summing over three coordinate vectors and using positivity yields
+\[
+ 2E+|a|^2\leq3+6\Delta_B(\rho).
+\]
+With $r=|a|^2\in[0,1]$, inequality~\eqref{eq:delta} gives
+\begin{equation}\label{eq:affine}
+ E\leq3(1-c_B)+(3c_B-2)r
+       \leq\max\{3(1-c_B),1\}.
+\end{equation}
+Taking square roots and using~\eqref{eq:fthree} proves the first
+assertion of Theorem~\ref{thm:main}.
+
+\section{Witnesses below the threshold}
+For $0\leq t<2/3$, set
+\[
+ D=2-2t-t^2,\qquad s=\frac{t(1-t)}D,\qquad
+ p=\sqrt{(1-t)(1-s^2)},\qquad q=1-t+ts.
+\]
+Here $D>0$: the function $2-2t-t^2$ is decreasing for $t\geq0$ and
+has value $2/9$ at $2/3$. Moreover $s\geq0$ and
+$D-t(1-t)=2-3t>0$, so $s<1$. In the ordered basis
+$00,01,10,11$, define
+\begin{equation}\label{eq:witness}
+ \rho_{t,s}=\frac12
+ \begin{pmatrix}
+ 1+s&0&0&p\\
+ 0&0&0&0\\
+ 0&0&t(1-s)&0\\
+ p&0&0&(1-t)(1-s)
+ \end{pmatrix}.
+\end{equation}
+It is positive because it is the sum of
+$|v\rangle\langle v|/2$ and $t(1-s)|10\rangle\langle10|/2$, where
+$v=\sqrt{1+s}|00\rangle+\sqrt{(1-t)(1-s)}|11\rangle$.
+Its trace is one. Reading off the Pauli coefficients gives
+\[
+ a=(0,0,s),\quad b=(0,0,t+(1-t)s),\quad
+ T=\operatorname{diag}(p,-p,q).
+\]
+Thus $b-T^{\mathsf T}a=(0,0,t(1-s^2))$ and $c_B=t$. Direct expansion
+gives the exact identity
+\begin{equation}\label{eq:energy}
+ \big(2p^2+q^2-1\big)D=(2-3t)^2>0.
+\end{equation}
+Equation~\eqref{eq:fthree} proves $\F(\rho_{t,s})>1$.
+Together with~\eqref{eq:bound}, this finishes Theorem~\ref{thm:main}.
+If Bob's laboratory frame is fixed, a Bob local unitary can rotate
+the state so that the equal-energy frame constructed above is that
+laboratory frame; $c_B$ is invariant under this rotation.
+
+For a concrete correction to the decimal cutoff take
+\begin{equation}\label{eq:decimal}
+ t=\frac{199}{300}>\frac{33}{50},\qquad
+ D=\frac{20999}{90000},\qquad s=\frac{20099}{20999},\qquad
+ \F(\rho_{t,s})^2=\frac{21008}{20999}>1.
+\end{equation}
+Thus the literal cutoff $0.66=33/50$ excludes genuine violations;
+the exact corrected cutoff is $2/3$.
+
+\section{The companion conjectures of Milne et al.}
+Write $B=\beta/2$ for the CHSH value normalized to classical bound one,
+as in~\cite{DSS}, and $f(\rho)=\max_e\langle e|\rho|e\rangle$ over
+unit maximally entangled vectors. The following resolves
+Conjecture~1 (p.~3) and Conjecture~2 (p.~4), Section V of
+arXiv:1404.3951v2~\cite{Milne}, with either party's centre.
+In this normalization the quantum maximum of $B$ is $\sqrt2$,
+not the value $2$ printed in Table I, cases 2 and 5, p.~5 of~\cite{DSS}.
+Indeed each singular value of $T$ is at most one, because a product
+of two unit spin observables has operator norm one; hence
+$B^2=s_1^2+s_2^2\leq2$, with equality for a Bell state.
+\begin{corollary}\label{cor:companions}
+For every two-qubit state,
+\[
+ B(\rho)\leq\max\{\sqrt{2(1-c_B)},1\},\qquad
+ f(\rho)\leq1-c_B/2.
+\]
+The CHSH bound is a sharp supremum at each $c_B\in[0,1]$;
+the fully entangled fraction bound is attained at each such centre.
+\end{corollary}
+\begin{proof}
+If $s_1\geq s_2\geq s_3$ are the singular values of $T$, the CHSH
+optimization gives $B^2=s_1^2+s_2^2$~\cite{DSS,Milne}. This also follows
+by writing the sum and difference of Bob's two unit directions as
+orthogonal vectors, then optimizing their lengths and Alice's directions.
+Choose a unit left singular vector $n$ for $s_3$ in~\eqref{eq:flip}.
+Positivity of the overlap and~\eqref{eq:delta} give
+\[
+ B^2=E-|T^{\mathsf T}n|^2
+ \leq1+2\Delta_B(\rho)
+ \leq1+(1-|a|^2)(1-2c_B)
+ \leq\max\{2(1-c_B),1\}.
+\]
+For $|a|<1$, use the normalized canonical state $\eta$ above and
+$G=F^{-1}$, so $\rho=(G\otimes\id)\eta(G^\dagger\otimes\id)$.
+Since $\eta_A=\id/2$ and $\tr\rho=1$, $\tr(G^\dagger G)=2$.
+For every maximally entangled $e$,
+\[
+ \langle e|\rho|e\rangle
+ \leq(1-c_B/2)\langle e|(GG^\dagger\otimes\id)|e\rangle
+ =1-c_B/2.
+\]
+If $|a|=1$, $\rho$ is a product state and its fully entangled
+fraction is at most $1/2$, which suffices since $c_B\leq1$.
+
+For sharpness use~\eqref{eq:witness}, now with arbitrary
+$0\leq t<1$, $0\leq s<1$ and $p=\sqrt{(1-t)(1-s^2)}$.
+The same positivity and centre calculations still apply.
+For $t\leq1/2$, $s=0$ gives $B^2=2(1-t)$; for
+$1/2<t<1$, $s\uparrow1$ gives $B\to1$.
+Taking $s=t/(2-t)$ gives
+$\langle\Phi^+|\rho_{t,s}|\Phi^+\rangle=1-t/2$,
+where $\Phi^+=(|00\rangle+|11\rangle)/\sqrt2$.
+At $t=1$ the product $|00\rangle$ attains $B=1$, $f=1/2$.
+\end{proof}
+
+\section{Consequences for local filtering}
+For an invertible Alice filter $K$, define the normalized state
+$\rho_K=(K\otimes\id)\rho(K^\dagger\otimes\id)/
+\tr[(K^\dagger K\otimes\id)\rho]$ and let
+$\HF{A}(\rho)=\sup_K\F(\rho_K)$.
+Rescaling $K$ leaves $\rho_K$ unchanged, so filters satisfying
+$K^\dagger K\leq\id$ give the same optimization. Define $\HF{B}$
+by exchanging parties. Suprema allow limiting filters, as in the
+local-filtering setting of~\cite{VW}.
+
+\begin{corollary}\label{cor:filters}
+The corrected form of Result~2 of~\cite{DSS} is
+\[
+ c_B\geq2/3\ \Longrightarrow\ \HF{A}(\rho)\leq1,
+ \qquad
+c_A\geq2/3\ \Longrightarrow\ \HF{B}(\rho)\leq1.
+\]
+The CHSH counterpart is
+$c_B\geq1/2\Rightarrow\mathrm{HB}_A\leq1$ and
+$c_A\geq1/2\Rightarrow\mathrm{HB}_B\leq1$,
+including equality in Result~1 of~\cite{DSS}.
+\end{corollary}
+\begin{proof}
+An invertible Alice filter preserves Bob's steering ellipsoid
+\cite{Jevtic,DSS}. Explicitly, a positive Alice effect $M$ after filtering
+corresponds to $K^\dagger M K$ before filtering, and this congruence
+bijects positive effect rays. Every ray can be rescaled to an effect
+bounded by $\id$; its normalized conditional Bob state is unchanged
+by this rescaling. Hence the full set of conditional Bob states,
+and therefore $c_B$, is unchanged. Apply~\eqref{eq:bound} to each
+$\rho_K$ and take the supremum. Transposing $T$ preserves $\F=\|T\|_F$,
+so the other implication follows by exchange of parties. A nonzero
+rank-one filter gives a product state and also has $\F\leq1$.
+Apply Corollary~\ref{cor:companions} to the same invariant ellipsoid
+for the CHSH statements.
+\end{proof}
+
+\begin{lemma}\label{lem:filter}
+For an Alice filter, write its positive effect, up to a positive scalar,
+as $K^\dagger K=\id+u\cdot\sigma$, $|u|<1$. Then
+\begin{equation}\label{eq:general-filter}
+ \F(\rho_K)^2=
+ \frac{(1-|u|^2)(E-|b|^2)+|b+T^{\mathsf T}u|^2}
+ {(1+a\cdot u)^2}.
+\end{equation}
+\end{lemma}
+\begin{proof}
+The polar unitary in $K$ does not change $\F$. Normalization is
+$d=1+a\cdot u>0$ and the filtered Bob vector is
+$(b+T^{\mathsf T}u)/d$. The determinant of the Alice marginal gives
+$1-|a_K|^2=(1-|u|^2)(1-|a|^2)/d^2$.
+Equation~\eqref{eq:scaling} gives
+$\Delta_B(\rho_K)=(1-|u|^2)\Delta_B(\rho)/d^2$.
+Substitute these into
+$E_K=4\Delta_B(\rho_K)+1-|a_K|^2+|b_K|^2$.
+\end{proof}
+
+The mixture below and its unfiltered $\F$ condition were given by
+Mukherjee, Patro and Ganguly~\cite{MPG}, arXiv v1 (2021),
+Section IV.D, Eqs.~(33)--(34); their v2 (2022), Section IV.E,
+Eqs.~(29)--(30), retains these results and Section V.B gives
+diagonal-filter formulas. Trinh~\cite{Trinh} (2026), Section II,
+Eq.~(16), independently lists the two unfiltered transitions for
+a locally equivalent family. The following supplies a full
+arbitrary-one-sided-filter optimum as well as its transition.
+The same mixture and asymptotic two-sided filtering construction
+also appear in Ducuara, Susa and Reina~\cite{DSR},
+arXiv:2005.06339v2, Section V.D, p.~11; their v1 (2020)
+gives the general $X$-state correlation formulas in Table I.
+\begin{corollary}\label{cor:qd}
+For the family in Eq.~(13) and Fig.~4(b) of~\cite{DSS},
+\[
+ \omega_p=p|\Psi^-\rangle\langle\Psi^-|+(1-p)|00\rangle\langle00|,
+ \qquad |\Psi^-\rangle=(|01\rangle-|10\rangle)/\sqrt2,
+\]
+the full one-sided optimum is
+\begin{equation}\label{eq:qd-optimum}
+ \HF{A}(\omega_p)=\HF{B}(\omega_p)=
+ \begin{cases}
+ 1,&0\leq p\leq1/2,\\[2pt]
+ \displaystyle\sqrt{1+\frac{2(2p-1)^2}{-3p^2+6p-2}},
+       &1/2<p\leq1.
+ \end{cases}
+\end{equation}
+For every $p>0$, the two-sided filtered supremum is $\sqrt3$.
+In particular, $0<p\leq1/2$ gives locally AB-inaccessible maximal
+hidden $\F$ violation, with ``maximal'' interpreted as a supremum.
+For normalized CHSH, one-sided violation occurs exactly for $p>2/3$;
+the two-sided supremum is $\sqrt2$ for every $p>0$.
+The unfiltered transitions are $p>2/3$ for $\F$ and $p>1/\sqrt2$
+for CHSH.
+\end{corollary}
+\begin{proof}
+For $p>0$, $a=b=(0,0,1-p)$ and
+$T=\operatorname{diag}(-p,-p,1-2p)$, whence
+$c_A=c_B=2(1-p)/(2-p)$. This is at least $2/3$ precisely when
+$p\leq1/2$, giving the upper bound one by
+Corollary~\ref{cor:filters}. To see the opposite inequality and the
+strict transition, filter Alice by $K_x=\operatorname{diag}(\sqrt x,1)$,
+$0<x\leq1$. The normalization is $[p+(2-p)x]/2$ and
+\begin{equation}\label{eq:qd-filter}
+ \F((\omega_p)_{K_x})^2-1
+ =\frac{8px\big((2p-1)-(1-p)x\big)}{[p+(2-p)x]^2}.
+\end{equation}
+For $p>0$ this tends to zero as $x\downarrow0$, proving a
+supremum of at least one. If $p>1/2$, choose $x$ small enough that
+the numerator is positive. To prove that diagonal filters attain
+the full optimum, put $u=(u_1,u_2,z)$ in~\eqref{eq:general-filter}.
+The denominator is $(1+(1-p)z)^2$, independent of $u_1,u_2$;
+their squared-length coefficient in the numerator is $2p(1-2p)<0$.
+Thus setting $u_1=u_2=0$ increases the objective. Such effects are
+exactly diagonal filters up to scaling. For all $x>0$, the right side
+of~\eqref{eq:qd-filter} has its unique maximum at
+\[
+ x_* =\frac{p(2p-1)}{-4p^2+7p-2}\in(0,1].
+\]
+The two denominators in this formula and~\eqref{eq:qd-optimum}
+are positive on $[1/2,1]$; each concave quadratic is at least the
+smaller of its endpoint values. With $D_p=-4p^2+7p-2$ and
+$L_p=-3p^2+6p-2$, the difference between the proposed maximum
+increment and~\eqref{eq:qd-filter} is exactly
+\[
+ \frac{2[p(2p-1)-D_px]^2}{L_p[p+(2-p)x]^2}\geq0.
+\]
+Also $D_p-p(2p-1)=2(1-p)(3p-1)\geq0$, so $x_*\leq1$.
+Substitution proves~\eqref{eq:qd-optimum}.
+Symmetry proves the Bob statements.
+For $p=0$ the state is the pure product $|00\rangle$ and has $\F=1$.
+
+Finally applying $\operatorname{diag}(\varepsilon,1)$ on both parties,
+$0<\varepsilon\leq1$, gives $\omega_{p_\varepsilon}$ with
+$p_\varepsilon=p/[p+(1-p)\varepsilon^2]\to1$.
+Its $\F$ value tends to $\sqrt3$. For any density matrix each of
+three correlations has modulus at most one, so $\F\leq\sqrt3$.
+This proves the two-sided supremum. For CHSH, the invariant centre
+criterion gives one-sided nonviolation for $p\leq2/3$. In the filtered
+state, write $k=2p\sqrt x/[p+(2-p)x]$ and
+$\ell=((2-3p)x-p)/[p+(2-p)x]$ for its two equal transverse
+correlation magnitudes and longitudinal correlation, respectively.
+Then
+\[
+ k^2+\ell^2-1=
+ \frac{4px\big((3p-2)-2(1-p)x\big)}{[p+(2-p)x]^2}.
+\]
+For $p>2/3$ sufficiently small positive $x$ makes this positive, so
+$B^2=\max\{2k^2,k^2+\ell^2\}>1$. The same two-sided filters tend
+to the singlet and give the CHSH supremum $\sqrt2$.
+Finally the unfiltered energies are
+$\F^2=1-4p+6p^2$ and
+$B^2=\max\{2p^2,p^2+(1-2p)^2\}$, proving the stated transitions.
+\end{proof}
+
+\section{The other two example families}
+These consequences address Eqs.~(11)--(12) and Figs.~2--3 of~\cite{DSS}.
+In the asymmetric family the noise is normalized as
+$\rho_A\otimes\id/2$; a bare $\id$ there would give trace $2-p$,
+not a state. Let $0<\theta\leq\pi/4$, $z=\cos2\theta$,
+$\phi_\theta=\cos\theta|00\rangle+\sin\theta|11\rangle$ and
+$\rho_A=\rho_B=\operatorname{diag}(\cos^2\theta,\sin^2\theta)$;
+$e_3=(0,0,1)$.
+Pramanik et al.~\cite{Pramanik}, Section II, Eqs.~(1) and~(5),
+already gave the asymmetric family and its filter to an isotropic
+state. Here its full one-sided $\F$ optimum follows by optimizing
+all further filters, rather than just evaluating that selected filter.
+
+\begin{corollary}\label{cor:asymmetric}
+For the asymmetric state
+$\mu_{\theta,p}=p|\phi_\theta\rangle\langle\phi_\theta|
++(1-p)\rho_A\otimes\id/2$, $0\leq p\leq1$,
+\[
+ c_B=0,\quad c_A=\frac{z(1-p^2)}{1-p^2z^2},\quad
+ \HF{A}(\mu_{\theta,p})=\sqrt3p,\quad
+ \mathrm{HB}_A(\mu_{\theta,p})=\sqrt2p.
+\]
+Consequently $p>1/\sqrt3$ and $c_A\geq2/3$ certify
+Alice-accessible, Bob-inaccessible hidden $\F$ violation.
+This region is nonempty for each $1/\sqrt3<p<1$ and sufficiently
+small positive $\theta$.
+Likewise $p>1/\sqrt2$ and $c_A\geq1/2$ certify
+Alice-accessible, Bob-inaccessible hidden CHSH violation;
+this region is nonempty for every $1/\sqrt2<p<1$.
+\end{corollary}
+\begin{proof}
+The Bloch data are $a=ze_3$, $b=pze_3$ and
+$T=\operatorname{diag}(p\sin2\theta,-p\sin2\theta,p)$.
+These give the centres. Alice's filter
+$\operatorname{diag}(1/\cos\theta,1/\sin\theta)$, rescaled if
+needed, gives $\tau_p=p|\Phi^+\rangle\langle\Phi^+|+(1-p)\id_4/4$.
+Invertible Alice filters biject the one-sided filtering orbit.
+For $\tau_p$, $a=b=0$ and $TT^{\mathsf T}=p^2\id_3$;
+\eqref{eq:general-filter} is $p^2(3-2|u|^2)$, whose maximum is
+$3p^2$ at $u=0$. Corollary~\ref{cor:filters} excludes Bob's
+violation under the stated centre condition. As $z\uparrow1$,
+$c_A\to1$ for $p<1$.
+For CHSH, rotate the effect vector $u$ to the third axis of
+$\tau_p$. A diagonal-filter calculation gives correlation singular
+values $p,p\sqrt{1-|u|^2},p\sqrt{1-|u|^2}$, so
+$B^2=p^2(2-|u|^2)\leq2p^2$, with equality at $u=0$.
+The CHSH centre criterion excludes Bob's violation in the stated
+region, and the same limit $c_A\to1$ proves nonemptiness.
+\end{proof}
+
+\begin{corollary}\label{cor:symmetric}
+For the symmetric state
+$\nu_{\theta,p}=p|\phi_\theta\rangle\langle\phi_\theta|
++(1-p)\rho_A\otimes\rho_B$, both centres equal $z(1-p)$.
+Put $v=\cos\theta\sin\theta$,
+$J=(1-p)v^2$, $C=pv$ and
+$H=v\sqrt{p+(1-p)^2v^2}$. If
+\begin{equation}\label{eq:symmetric-region}
+ z(1-p)\geq2/3,\qquad C^2>2HJ,
+\end{equation}
+then $\nu_{\theta,p}$ has AB-inaccessible hidden $\F$ violation.
+For each $0<p<1/3$ these conditions hold at sufficiently small
+positive $\theta$. In particular $p=1/4$, $z=99/100$ is an
+explicit example.
+The analogous sufficient region for AB-inaccessible hidden CHSH
+violation is $z(1-p)\geq1/2$ and $C^2>4HJ$.
+For every $0<p<1/2$ this region is nonempty at sufficiently small
+positive $\theta$.
+\end{corollary}
+\begin{proof}
+Here $a=b=ze_3$ and
+$T=\operatorname{diag}(p\sin2\theta,-p\sin2\theta,p+(1-p)z^2)$,
+giving the centres. Write
+$d_{00}=\cos^2\theta[p+(1-p)\cos^2\theta]$ and
+$d_{11}=\sin^2\theta[p+(1-p)\sin^2\theta]$, so
+$\sqrt{d_{00}d_{11}}=H$.
+Both parties apply $K=\operatorname{diag}((d_{11}/d_{00})^{1/4},1)$.
+The normalized output has zero marginals and correlation matrix
+\[
+ \operatorname{diag}\left(\frac C{H+J},-\frac C{H+J},
+                         \frac{H-J}{H+J}\right).
+\]
+Its $\F^2-1=(2C^2-4HJ)/(H+J)^2$ is positive exactly under the
+second condition; the first excludes all one-sided violations.
+As $\theta\downarrow0$, $z\to1$ and
+$2HJ/v^2=2(1-p)v\sqrt{p+(1-p)^2v^2}\to0$, proving existence.
+For the stated example $c_A=c_B=297/400$ and $v^2=199/40000$;
+squaring the positive sides of $p^2>2(1-p)v\sqrt{p+(1-p)^2v^2}$
+gives the positive difference $110232319/102400000000$.
+For CHSH the same filtered state satisfies
+\[
+ B^2-1\geq\frac{C^2+(H-J)^2}{(H+J)^2}-1
+           =\frac{C^2-4HJ}{(H+J)^2}.
+\]
+This is positive in the stated region, while both one-sided
+violations are excluded by the centre criterion. Dividing
+$C^2>4HJ$ by $v^2>0$ and taking $\theta\downarrow0$
+gives $p^2>4(1-p)v\sqrt{p+(1-p)^2v^2}$ eventually;
+$z(1-p)\to1-p>1/2$ proves the claimed nonemptiness.
+\end{proof}
+
+\section{Coverage and verification}
+The source locators below refer to arXiv:2406.03945v1. The exact
+fixed-centre optimum below $2/3$, general closed formulas for one-sided
+filtering, and higher-dimensional and multipartite extensions remain
+outside these results.
+
+{\small
+\begin{longtable}{@{}>{\raggedright\arraybackslash}p{0.37\textwidth}>{\raggedright\arraybackslash}p{0.56\textwidth}@{}}
+\toprule
+Source item & Mathematical coverage\\
+\midrule
+Section II, p.~3, QSE conjecture, $\F$ part
+ & Proved: a centre-only bound, \eqref{eq:bound}. The source
+ does not assert this particular formula.\\[3pt]
+Same paragraph, proposed form of $f_{\F}$; Fig.~1(b)
+ & Answered: yes, an explicit admissible function and exact
+ violation threshold $2/3$. The optimal envelope is not determined.\\[3pt]
+Section III.C, Result~2, p.~6
+ & Refuted and corrected at its literal decimal cutoff:
+ \eqref{eq:decimal} and Corollary~\ref{cor:filters}.\\[3pt]
+Section IV.C, Eq.~(13), Fig.~4(b)
+ & Proved: the conditional example of Ducuara et al. (2024),
+ including $p=1/2$. Answered: yes, the full one-sided formula
+ \eqref{eq:qd-optimum} for this family.\\[3pt]
+Unfiltered $\F$ condition for Eq.~(13)
+ & Reproved; prior proof Mukherjee, Patro and Ganguly (2021),
+ Eqs.~(33)--(34); later independent listing Trinh (2026), Eq.~(16).\\[3pt]
+Section II, CHSH part; Result~1; Fig.~4(a)
+ & Proved: Corollaries~\ref{cor:companions}--\ref{cor:qd},
+ including the one-sided threshold $p=2/3$ for Eq.~(13).\\[3pt]
+Table I, p.~5, cases 2 and 5, $\mathrm{HB}=2$
+ & Refuted and corrected in the normalization of Eq.~(2):
+ the maximal quantum value is $\sqrt2$.\\[3pt]
+Milne et al., Section V, Conjectures~1--2
+ & Proved: both sharp general-state bounds in
+ Corollary~\ref{cor:companions}; their canonical-state CHSH
+ bound was proved by Milne et al. (2014), Theorem~1.\\[3pt]
+Canonical spectral bound, Lemma~\ref{lem:canonical}
+ & Reproved; prior proof Bravyi (2003), Eq.~(2), by specialization.\\[3pt]
+Canonical purity bound, Lemma~\ref{lem:canonical}
+ & Reproved; prior proof Morelli et al. (2023), Theorem~1.\\[3pt]
+Section IV.A--B, Eqs.~(11)--(12), Figs.~2--3
+ & Proved: Corollaries~\ref{cor:asymmetric}--\ref{cor:symmetric}
+ give certified hidden-violation regions for both $\F$ and CHSH.
+ Answered: yes, the closed Alice optima for the asymmetric family;
+ a complete classification is not covered.\\[3pt]
+Section V, further questions
+ & Answered: yes, closed one-sided formulas for $\omega_p$
+ and for Alice on $\mu_{\theta,p}$. General one-sided optima,
+ LHV/LHS models, applications, other dimensions and correlation
+ measures are not covered.\\
+\bottomrule
+\end{longtable}
+}
+
+The pinned Lean declaration
+\href{https://github.com/the-omega-institute/trureturing/blob/5a1fca9e717166d9d52651194f897dda2b9ff37f/D5/S3/Quantum/Contextuality/SteeringEllipsoidFThreeThreshold.lean}{\texttt{SteeringEllipsoidFThreeThreshold.result}}
+has precisely the two clauses of Theorem~\ref{thm:main}: the universal
+bound and a violating state at every $0\leq t<2/3$, for complex
+$4\times4$ positive semidefinite trace-one matrices, with the
+centre and orthonormal-frame definitions used above.
+The companion declarations
+\href{https://github.com/the-omega-institute/trureturing/blob/5a1fca9e717166d9d52651194f897dda2b9ff37f/D5/S3/Quantum/Entanglement/SteeringEllipsoidCHSH.lean}{\texttt{SteeringEllipsoidCHSH.result}}
+and
+\href{https://github.com/the-omega-institute/trureturing/blob/5a1fca9e717166d9d52651194f897dda2b9ff37f/D5/S3/Quantum/Entanglement/SteeringEllipsoidFullyEntangledFraction.lean}{\texttt{SteeringEllipsoidFullyEntangledFraction.result}}
+state, respectively, the universal CHSH bound with sharp supremum
+at every centre, and the fully entangled fraction bound with an
+attaining state at every centre. Both use Alice's centre; swapping
+the parties gives the Bob-centre versions in
+Corollary~\ref{cor:companions}. The CHSH declaration uses
+$\beta=2B$, with classical bound two. The equality
+\eqref{eq:fthree}, the filter identity, and the filtering and example-family
+corollaries have written proofs here; they are not clauses of these
+three declarations. The accompanying
+\texttt{verify.py} checks the algebraic identities, finite rational
+witness families and finite density-matrix examples; these finite
+checks supplement the all-parameter proofs.
+\texttt{verify-siblings.py} additionally checks the isotropic-state
+filtered singular values and the symmetric-family CHSH identity.
+
+\begin{thebibliography}{99}
+\bibitem{DSS}
+A.~F.~Ducuara, C.~E.~Susa and P.~Skrzypczyk,
+Locally inaccessible hidden quantum correlations,
+\emph{Phys. Rev. A} \textbf{110}, 022435 (2024).
+\href{https://doi.org/10.1103/PhysRevA.110.022435}{doi:10.1103/PhysRevA.110.022435};
+\href{https://arxiv.org/abs/2406.03945v1}{arXiv:2406.03945v1}.
+\bibitem{Jevtic}
+S.~Jevtic, M.~Pusey, D.~Jennings and T.~Rudolph,
+Quantum steering ellipsoids,
+\emph{Phys. Rev. Lett.} \textbf{113}, 020402 (2014).
+\href{https://doi.org/10.1103/PhysRevLett.113.020402}{doi:10.1103/PhysRevLett.113.020402}.
+\bibitem{Milne}
+A.~Milne, D.~Jennings, S.~Jevtic and T.~Rudolph,
+Quantum correlations of two-qubit states with one maximally mixed marginal,
+\emph{Phys. Rev. A} \textbf{90}, 024302 (2014).
+\href{https://doi.org/10.1103/PhysRevA.90.024302}{doi:10.1103/PhysRevA.90.024302};
+\href{https://arxiv.org/abs/1404.3951v2}{arXiv:1404.3951v2}.
+\bibitem{Costa}
+A.~C.~S.~Costa and R.~M.~Angelo,
+Quantification of Einstein--Podolsky--Rosen steering for two-qubit states,
+\emph{Phys. Rev. A} \textbf{93}, 020103(R) (2016), corrected 8 August 2019.
+\href{https://doi.org/10.1103/PhysRevA.93.020103}{doi:10.1103/PhysRevA.93.020103}.
+\bibitem{VW}
+F.~Verstraete and M.~M.~Wolf,
+Entanglement versus Bell violations and their behavior under local filtering operations,
+\emph{Phys. Rev. Lett.} \textbf{89}, 170401 (2002).
+\href{https://doi.org/10.1103/PhysRevLett.89.170401}{doi:10.1103/PhysRevLett.89.170401}.
+\bibitem{MPG}
+K.~Mukherjee, T.~Patro and N.~Ganguly,
+Role of steering inequality in quantum key distribution protocol,
+\emph{Quanta} \textbf{12}, 1--21 (2023);
+\href{https://doi.org/10.12743/quanta.v12i1.210}{doi:10.12743/quanta.v12i1.210}.
+\href{https://arxiv.org/abs/2106.12759v1}{arXiv:2106.12759v1} (2021);
+\href{https://arxiv.org/abs/2106.12759v2}{v2} (2022).
+\bibitem{Trinh}
+X.~D.~Trinh, Operational thresholds of Bell mixtures with complex X noise,
+\href{https://arxiv.org/abs/2608.17609v1}{arXiv:2608.17609v1} (2026).
+\bibitem{Pramanik}
+T.~Pramanik, Y.-W.~Cho, S.-W.~Han, S.-Y.~Lee, Y.-S.~Kim and S.~Moon,
+Revealing hidden quantum steerability using local filtering operations,
+\emph{Phys. Rev. A} \textbf{99}, 030101(R) (2019).
+\href{https://doi.org/10.1103/PhysRevA.99.030101}{doi:10.1103/PhysRevA.99.030101};
+\href{https://arxiv.org/abs/1707.08285v2}{arXiv:1707.08285v2}.
+\bibitem{XingYang}
+L.-L.~Xing and H.~Yang,
+Bounding entanglement and Bell nonlocality for arbitrary two-qubit
+state via quantum steering ellipsoid,
+\emph{Physica Scripta} \textbf{101}, 135103 (2026),
+published 27 March 2026.
+\href{https://doi.org/10.1088/1402-4896/ae5354}{doi:10.1088/1402-4896/ae5354}.
+\bibitem{Bravyi}
+S.~Bravyi, Requirements for compatibility between local and
+multipartite quantum states,
+\href{https://arxiv.org/abs/quant-ph/0301014v2}{arXiv:quant-ph/0301014v2}
+(2003), Eq.~(2), p.~3.
+\bibitem{Morelli}
+S.~Morelli, C.~Eltschka, M.~Huber and J.~Siewert,
+Correlation constraints and the Bloch geometry of two qubits,
+\emph{Phys. Rev. A} \textbf{109}, 012423 (2024).
+\href{https://doi.org/10.1103/PhysRevA.109.012423}{doi:10.1103/PhysRevA.109.012423};
+\href{https://arxiv.org/abs/2303.11400v1}{arXiv:2303.11400v1}
+(20 March 2023), Theorem~1.
+\bibitem{Wollmann}
+S.~Wollmann et al., Maximisation of Quantum Correlations under Local
+Filtering Operations, \emph{2019 Conference on Lasers and Electro-Optics
+Europe and European Quantum Electronics Conference}, p.~1 (June 2019).
+\href{https://doi.org/10.1109/CLEOE-EQEC.2019.8871647}{doi:10.1109/CLEOE-EQEC.2019.8871647}.
+\bibitem{DSR}
+A.~F.~Ducuara, C.~E.~Susa and J.~H.~Reina,
+Emergence of maximal hidden quantum correlations and its trade-off
+with the filtering probability in dissipative two-qubit systems,
+\emph{Physica A} \textbf{594}, 127035 (2022).
+\href{https://doi.org/10.1016/j.physa.2022.127035}{doi:10.1016/j.physa.2022.127035};
+\href{https://arxiv.org/abs/2005.06339v1}{arXiv:2005.06339v1} (2020),
+\href{https://arxiv.org/abs/2005.06339v2}{v2} (2022).
+\end{thebibliography}
+\end{document}

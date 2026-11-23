@@ -1,0 +1,9 @@
+{
+  "scope": "exact algebra supporting the written CHSH sibling proofs in note.tex",
+  "status": "pass",
+  "symbolic_identities": [
+    "normalized isotropic state after diagonal one-sided filtering",
+    "filtered isotropic correlation Gram matrix",
+    "symmetric-family CHSH lower-bound identity"
+  ]
+}

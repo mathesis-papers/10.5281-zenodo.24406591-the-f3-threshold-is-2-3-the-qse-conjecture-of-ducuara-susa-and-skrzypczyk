@@ -1,0 +1,25 @@
+{
+  "id": "ducuara-susa-skrzypczyk-2024-f3-steering-ellipsoid-threshold",
+  "revision": 3,
+  "problem_ids": [
+    "ducuara-susa-skrzypczyk-2024-f3-steering-ellipsoid-threshold",
+    "milne-jennings-jevtic-rudolph-2014-chsh-centre-bound",
+    "milne-jennings-jevtic-rudolph-2014-fully-entangled-fraction"
+  ],
+  "topic": "The exact steering-ellipsoid centre threshold for violation of the rotationally optimized three-setting F3 inequality",
+  "title": "The F3 threshold is 2/3: the QSE conjecture of Ducuara, Susa and Skrzypczyk (arXiv:2406.03945v1, Section II, p. 3) and extensions of Milne et al. (2014), Mukherjee, Patro and Ganguly (2021), and Morelli et al. (2023)",
+  "creators": [
+    {
+      "name": "Ma, Haobo",
+      "affiliation": "ChronoAI Pte Ltd, Singapore"
+    },
+    {
+      "name": "Zhang, Wenlin",
+      "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore"
+    }
+  ],
+  "abstract": "Extending the canonical-state bounds of Milne et al. (2014) and Morelli et al. (2023) and the filtering examples of Mukherjee, Patro and Ganguly (2021), we prove the F3 part of the QSE conjecture of Ducuara, Susa and Skrzypczyk (2024), arXiv:2406.03945v1, Section II, p. 3, by establishing F3(rho) <= max(sqrt(3(1-c_B)), 1) for every two-qubit state, where c_B is the length of Bob's steering-ellipsoid centre. Every 0 <= c_B < 2/3 occurs for a state with F3 > 1, so the exact violation threshold is 2/3, rather than the reported numerical estimate 0.66. The bound follows from a purity estimate after marginal whitening and three positive spin-flip overlaps. It makes the one-sided filtering criterion of their Result 2 unconditional at the corrected threshold. We determine the full one-sided optimum for their quasi-distillable family, certify their other two example families, and derive the sharp companion CHSH and fully entangled fraction bounds conjectured by Milne et al. (2014), Section V, Conjectures 1-2.",
+  "summary": "The exact F3 violation-supporting centres are [0,2/3). Sharp companion bounds are B <= max(sqrt(2(1-c_B)),1) and f <= 1-c_B/2. For the quasi-distillable family, HF3A=HF3B=1 for p<=1/2, and sqrt(1+2(2p-1)^2/(-3p^2+6p-2)) for p>1/2; one-sided CHSH violation occurs iff p>2/3. The asymmetric family has HF3A=sqrt(3)p and HBA=sqrt(2)p. Explicit symmetric-family conditions certify AB-inaccessible hidden F3 and CHSH violation. The canonical spectral and purity estimates reprove specializations of Bravyi (2003) and Morelli et al. (2023). Xing and Yang (2026), DOI 10.1088/1402-4896/ae5354, and Wollmann et al. (2019), DOI 10.1109/CLEOE-EQEC.2019.8871647, are credited. Their full texts are unavailable for comparison; possible overlap with the centre-only bounds, reusable filtering inequalities or one-sided optima remains unresolved and no priority relative to those contributions is asserted.",
+  "license": "cc-by-4.0",
+  "evidence_url": "https://github.com/the-omega-institute/trureturing/blob/5a1fca9e717166d9d52651194f897dda2b9ff37f/D5/S3/Quantum/Contextuality/SteeringEllipsoidFThreeThreshold.lean"
+}
