@@ -1,0 +1,84 @@
+\documentclass{beamer}
+\input{tbook-deck}
+\title{The $F_3$ steering threshold is $2/3$}
+\author{Haobo Ma and Wenlin Zhang}
+\institute{Paper affiliations: ChronoAI Pte Ltd, Singapore; National University of Singapore}
+\date{Based on version 3, 22 November 2026}
+\begin{document}
+% Manuscript: Title and abstract
+\begin{frame}
+  \titlepage
+  \note{This is a presentation of the accepted paper by Haobo Ma and Wenlin Zhang, not a report of new work by a speaker. Credit the question to Ducuara, Susa and Skrzypczyk.}
+\end{frame}
+% Manuscript: Sections 1--6
+\begin{frame}{Outline}
+  \tableofcontents
+  \note{Separate the universal ceiling, the existence witness, and the application to local filtering.}
+\end{frame}
+\section{The threshold}
+\subsection{Question and statement}
+% Manuscript: Section 1, equations for centre and F3; Theorem 1
+\begin{frame}{What the centre measures}
+  Bob's conditional states form an ellipsoid inside the Bloch ball.
+  \[
+    c_B=\left|\frac{b-T^{\mathsf T}a}{1-|a|^2}\right| \quad (|a|<1).
+  \]
+  A pure Alice marginal gives the singleton centre $b$.
+  In the optimized three-setting test, Bob chooses a perpendicular frame and Alice optimizes her matching directions. Violation means $F_3>1$.
+  \note{The centre is an offset, not a radius. Explain that a prescribed frame can give a smaller score. A failed test is not a statement about every possible measurement.}
+\end{frame}
+% Manuscript: Theorem 1 and Section 3
+\begin{frame}{No violation at the endpoint}
+  \begin{bookresult}{f3-threshold}
+    Every two-qubit state obeys $F_3\le \max\{\sqrt{3(1-c_B)},1\}$.
+    For every $0\le t<2/3$, a state has $c_B=t$ and $F_3>1$.
+  \end{bookresult}
+  \note{The first clause is universal. The second is existential at each centre. The numerical $0.66$ is not the exact cutoff; at $t=199/300$ the paper gives $F_3^2=21008/20999$.}
+\end{frame}
+\section{Proof mechanism}
+\subsection{Upper bound and witness}
+% Manuscript: Sections 1--2, canonical lemma and affine inequality
+\begin{frame}{A line with changing slope}
+  Set $E=\|T\|_F^2=F_3^2$ and $r=|a|^2$.
+  \begin{enumerate}
+    \item Whitening: $\Delta_B\le(1-r)(1/2-c_B)$.
+    \item Three positive spin-flip overlaps: $2E+r\le3+6\Delta_B$.
+    \item Hence $E\le3(1-c_B)+(3c_B-2)r$ for $0\le r\le1$.
+  \end{enumerate}
+  At $r=0$ the ceiling is $3(1-c_B)$; at $r=1$ it is $1$.
+  \note{Whitening sets Alice's marginal to $I/2$. Explain that the purity difference scales by the determinant of the inverse whitening filter. The three overlaps have nonnegative trace because each is between positive matrices.}
+\end{frame}
+% Manuscript: Section 3, witness matrix and energy identity
+\begin{frame}{A separate construction proves existence}
+  Put $D=2-2t-t^2$ and $s=t(1-t)/D$. The witness has a positive rank-one block on $00,11$, an extra diagonal weight on $10$, and trace one.
+  \[
+    c_B=t,\qquad D(F_3^2-1)=(2-3t)^2.
+  \]
+  For $0\le t<2/3$, $D>0$ and the increment is positive.
+  \note{A ceiling above one is not a violation. This state supplies the missing existential quantifier. At the threshold the numerator tends to zero; do not include the endpoint.}
+\end{frame}
+\section{Consequences}
+\subsection{Filters and scope}
+% Manuscript: Sections 4--6, companion and filtering corollaries
+\begin{frame}{What a local filter cannot move}
+  An invertible filter on Alice bijects her positive effect rays. Thus Bob's ellipsoid is invariant.
+  \begin{itemize}
+    \item One-sided $F_3$ is blocked at $c_B\ge2/3$; normalized CHSH at $c_B\ge1/2$.
+    \item For the singlet mixture, unilateral $F_3$ needs $p>1/2$; two parties can approach $\sqrt3$ for every $p>0$.
+    \item The asymmetric and symmetric examples give certified regions, not a full classification.
+  \end{itemize}
+  \note{Distinguish $F_3$ from normalized CHSH. Swap parties for the corresponding Bob-only exclusion. The two-party result is a supremum, and the filters approaching it can have vanishing success probability.}
+\end{frame}
+% Manuscript: Coverage and verification; bibliography
+\begin{frame}{Sources and evidence}
+  \small
+  Ma and Zhang, v3, \href{https://doi.org/10.5281/zenodo.24406592}{DOI 10.5281/zenodo.24406592}, CC BY 4.0.\\[4pt]
+  Ducuara, Susa and Skrzypczyk, arXiv:2406.03945v1, Section II, p.~3.\\[4pt]
+  Companion results: Milne et al.; purity and spectral bounds: Morelli et al.
+  and Bravyi. Prior singlet-mixture calculation: Mukherjee, Patro and Ganguly.
+  \note{The formal ledger concerns the exact main theorem. Companion Lean statements use the exchanged parties; do not present nearby declarations as exact proofs of the filter identities or example families.}
+\end{frame}
+\appendix
+% Manuscript: Section 7, coverage and verification
+\FormalVerification
+\end{document}

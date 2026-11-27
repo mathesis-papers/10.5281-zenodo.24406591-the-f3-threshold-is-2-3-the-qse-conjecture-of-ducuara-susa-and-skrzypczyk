@@ -1,0 +1,52 @@
+{
+  "results": {
+    "f3-threshold": {
+      "comparison_verdict": "same",
+      "compared_public_gid": "D5/S3/Quantum/Contextuality/SteeringEllipsoidFThreeThreshold.result",
+      "comparison_commit": "8a24ea4e79de962725aab9d9b49cc605fcc211d8",
+      "scope": "Exact: complex PSD trace-one state, full and singular marginal branches for the Bob centre, unit Alice settings and a perpendicular Bob frame, universal bound and strict witnesses at every $0\\le t<2/3$. Compactness identifies the manuscript maximum with the Lean supremum. The interval is the immediate consequence of the two clauses."
+    },
+    "canonical-bounds": {
+      "comparison_verdict": "variant",
+      "compared_public_gid": "D5/S3/Quantum/Entanglement/SteeringEllipsoidFullyEntangledFraction.canonical_bound",
+      "comparison_commit": "8a24ea4e79de962725aab9d9b49cc605fcc211d8",
+      "scope": "The spectral clause is the quadratic-form statement `D5/S3/Quantum/Entanglement/SteeringEllipsoidFullyEntangledFraction.canonical_bound` after party exchange. The purity clause specializes `D5/S3/Quantum/Entanglement/SteeringEllipsoidCHSH.delta_le_centre` at the maximally mixed marginal after party exchange. No single public declaration states the conjunction; both clauses are already available, so no duplicate request."
+    },
+    "companions": {
+      "comparison_verdict": "variant",
+      "compared_public_gid": "D5/S3/Quantum/Entanglement/SteeringEllipsoidCHSH.result",
+      "comparison_commit": "8a24ea4e79de962725aab9d9b49cc605fcc211d8",
+      "scope": "`D5/S3/Quantum/Entanglement/SteeringEllipsoidCHSH.result` gives the Alice-centre CHSH upper bound and epsilon sharpness for every t in [0,1]. `D5/S3/Quantum/Entanglement/SteeringEllipsoidFullyEntangledFraction.result` gives the Alice-centre fraction bound and attained equality at every t in [0,1]. Swap parties and divide the CHSH score by two. Neither declaration alone states the Bob-centre conjunction; no duplicate request."
+    },
+    "filter-thresholds": {
+      "comparison_verdict": "variant",
+      "compared_public_gid": "D5/S3/Quantum/Contextuality/SteeringEllipsoidFThreeThreshold.result",
+      "comparison_commit": "8a24ea4e79de962725aab9d9b49cc605fcc211d8",
+      "scope": "`D5/S3/Quantum/Contextuality/SteeringEllipsoidFThreeThreshold.result` and `D5/S3/Quantum/Entanglement/SteeringEllipsoidCHSH.result` bound single unfiltered states, not suprema over all invertible local filters. The request concerns invariance of the conditioning set and lifting those bounds to both parties, including equality at the thresholds."
+    },
+    "filter-energy": {
+      "comparison_verdict": "none",
+      "compared_public_gid": null,
+      "comparison_commit": "8a24ea4e79de962725aab9d9b49cc605fcc211d8",
+      "scope": "Inspected `D5/S3/Quantum/Contextuality/SteeringEllipsoidFThreeThreshold.result` and the determinant-scaling and whitening helpers in the CHSH module. They are ingredients, not the rational identity for an arbitrary positive effect with norm strictly below one."
+    },
+    "singlet-optimum": {
+      "comparison_verdict": "none",
+      "compared_public_gid": null,
+      "comparison_commit": "8a24ea4e79de962725aab9d9b49cc605fcc211d8",
+      "scope": "The centre-threshold results do not state the exact full-filter one-sided rational optimum, the CHSH switch, or the two limiting two-sided suprema for this mixture. The request can reuse checked single-state bounds rather than reprove them."
+    },
+    "asymmetric-optima": {
+      "comparison_verdict": "none",
+      "compared_public_gid": null,
+      "comparison_commit": "8a24ea4e79de962725aab9d9b49cc605fcc211d8",
+      "scope": "No matching declaration located for the isotropic filtering orbit, full Alice optima for both scores, or the Bob-side exclusion regions in this asymmetric family."
+    },
+    "symmetric-region": {
+      "comparison_verdict": "none",
+      "compared_public_gid": null,
+      "comparison_commit": "8a24ea4e79de962725aab9d9b49cc605fcc211d8",
+      "scope": "The frozen centre bounds help exclude single-side violations, but do not construct the two-sided balancing filter or prove the two sufficient regions and their nonemptiness."
+    }
+  }
+}

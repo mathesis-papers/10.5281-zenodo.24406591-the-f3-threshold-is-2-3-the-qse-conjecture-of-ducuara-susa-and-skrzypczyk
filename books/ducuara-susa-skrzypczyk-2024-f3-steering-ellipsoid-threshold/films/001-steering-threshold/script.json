@@ -1,0 +1,23 @@
+{
+  "voice": "af_heart",
+  "speed": 0.94,
+  "say": {},
+  "music": {"bpm": 80, "progression": "a-minor"},
+  "scenes": [
+    {"id": "centre", "name": "THE CENTRE", "lead": 0.7, "tail": 0.7, "lines": [
+      ["Alice measures her quantum coin. After learning her result, Bob can place his own coin at a point in this ball.", "Alice 测量她的量子硬币。得知结果后，Bob 可以把自己的条件状态画成球内的一点。"],
+      ["All possible points fill an ellipsoid. We measure the offset of its centre, not its size.", "所有可能的点组成一个椭球。我们量的是中心的偏移，不是椭球的大小。"],
+      ["Bob chooses three perpendicular settings. The test is violated only when the best score exceeds one.", "Bob 选择三个相互垂直的设置。只有最佳分数严格超过一，才算违背测试。"]
+    ]},
+    {"id": "ceiling", "name": "THE CEILING", "lead": 0.5, "tail": 0.8, "lines": [
+      ["The squared score is a sum of squared correlations. Positivity bounds it by a line whose horizontal coordinate lies between zero and one.", "分数的平方等于相关量的平方和。正性给出一条直线作为上界，横坐标在零和一之间。"],
+      ["The line ends at height one. At its other end the height is three times one minus the centre offset.", "直线一端的高度是一。另一端的高度是三乘以一减中心偏移。"],
+      ["At two thirds the line is flat at one. Beyond two thirds neither end rises above one.", "偏移为三分之二时，这条线水平，高度为一。偏移更大时，两端都不超过一。"]
+    ]},
+    {"id": "witness", "name": "THE WITNESS", "lead": 0.5, "tail": 1.4, "lines": [
+      ["Below two thirds, a ceiling above one does not prove a violation. For that we need a separate state.", "在三分之二以下，上界超过一并不能证明违背。还需要另找一个状态。"],
+      ["At every smaller offset, the authors construct a state whose squared score exceeds one by a positive square divided by a positive number.", "在每个更小的偏移量上，作者构造的状态让分数平方超过一，增量为正数的平方除以正数。"],
+      ["So exactly the offsets from zero up to, but not including, two thirds allow this test to be violated. This does not classify all steering tests.", "因此，恰好从零到三分之二、但不包含三分之二的偏移量允许这个测试被违背。这不是对所有导引测试的分类。"]
+    ]}
+  ]
+}

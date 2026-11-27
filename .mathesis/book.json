@@ -1,0 +1,91 @@
+{
+  "book": "ducuara-susa-skrzypczyk-2024-f3-steering-ellipsoid-threshold",
+  "pending_claims": [],
+  "results": {
+    "f3-threshold": {
+      "claim": "collected:ducuara-susa-skrzypczyk-2024-f3-steering-ellipsoid-threshold:3:s1",
+      "gids": [
+        "D5/S3/Quantum/Contextuality/SteeringEllipsoidFThreeThreshold.result"
+      ],
+      "comparison_verdict": "same",
+      "compared_public_gid": "D5/S3/Quantum/Contextuality/SteeringEllipsoidFThreeThreshold.result",
+      "comparison_commit": "8a24ea4e79de962725aab9d9b49cc605fcc211d8"
+    },
+    "canonical-bounds": {
+      "claim": "collected:ducuara-susa-skrzypczyk-2024-f3-steering-ellipsoid-threshold:3:s2",
+      "gids": [],
+      "comparison_verdict": "variant",
+      "compared_public_gid": "D5/S3/Quantum/Entanglement/SteeringEllipsoidFullyEntangledFraction.canonical_bound",
+      "comparison_commit": "8a24ea4e79de962725aab9d9b49cc605fcc211d8"
+    },
+    "companions": {
+      "claim": "collected:ducuara-susa-skrzypczyk-2024-f3-steering-ellipsoid-threshold:3:s3",
+      "gids": [],
+      "comparison_verdict": "variant",
+      "compared_public_gid": "D5/S3/Quantum/Entanglement/SteeringEllipsoidCHSH.result",
+      "comparison_commit": "8a24ea4e79de962725aab9d9b49cc605fcc211d8"
+    },
+    "filter-thresholds": {
+      "claim": "collected:ducuara-susa-skrzypczyk-2024-f3-steering-ellipsoid-threshold:3:s4",
+      "gids": [],
+      "comparison_verdict": "variant",
+      "compared_public_gid": "D5/S3/Quantum/Contextuality/SteeringEllipsoidFThreeThreshold.result",
+      "comparison_commit": "8a24ea4e79de962725aab9d9b49cc605fcc211d8",
+      "formalization_request": {
+        "label": "Corollary 4 — One-sided exclusion at the steering and CHSH thresholds",
+        "url": "https://github.com/the-omega-institute/trureturing-requests/issues/598"
+      }
+    },
+    "filter-energy": {
+      "claim": "collected:ducuara-susa-skrzypczyk-2024-f3-steering-ellipsoid-threshold:3:s5",
+      "gids": [],
+      "comparison_verdict": "none",
+      "compared_public_gid": null,
+      "comparison_commit": "8a24ea4e79de962725aab9d9b49cc605fcc211d8",
+      "formalization_request": {
+        "label": "Lemma 5 — Exact three-setting score under a one-sided filter",
+        "url": "https://github.com/the-omega-institute/trureturing-requests/issues/599"
+      }
+    },
+    "singlet-optimum": {
+      "claim": "collected:ducuara-susa-skrzypczyk-2024-f3-steering-ellipsoid-threshold:3:s6",
+      "gids": [],
+      "comparison_verdict": "none",
+      "compared_public_gid": null,
+      "comparison_commit": "8a24ea4e79de962725aab9d9b49cc605fcc211d8",
+      "formalization_request": {
+        "label": "Corollary 6 — Optimal filtered scores for the singlet-product mixture",
+        "url": "https://github.com/the-omega-institute/trureturing-requests/issues/600"
+      }
+    },
+    "asymmetric-optima": {
+      "claim": "collected:ducuara-susa-skrzypczyk-2024-f3-steering-ellipsoid-threshold:3:s7",
+      "gids": [],
+      "comparison_verdict": "none",
+      "compared_public_gid": null,
+      "comparison_commit": "8a24ea4e79de962725aab9d9b49cc605fcc211d8",
+      "formalization_request": {
+        "label": "Corollary 7 — One-sided optima of the asymmetric noisy Schmidt family",
+        "url": "https://github.com/the-omega-institute/trureturing-requests/issues/601"
+      }
+    },
+    "symmetric-region": {
+      "claim": "collected:ducuara-susa-skrzypczyk-2024-f3-steering-ellipsoid-threshold:3:s8",
+      "gids": [],
+      "comparison_verdict": "none",
+      "compared_public_gid": null,
+      "comparison_commit": "8a24ea4e79de962725aab9d9b49cc605fcc211d8",
+      "formalization_request": {
+        "label": "Corollary 8 — Two-sided hidden violations for the symmetric noisy Schmidt family",
+        "url": "https://github.com/the-omega-institute/trureturing-requests/issues/602"
+      }
+    }
+  },
+  "stage": "complete",
+  "titles": {
+    "en": "The F3 threshold is 2/3: the QSE conjecture of Ducuara, Susa and Skrzypczyk (arXiv:2406.03945v1, Section II, p. 3) and extensions of Milne et al. (2014), Mukherjee, Patro and Ganguly (2021), and Morelli et al. (2023)",
+    "zh": "The F3 threshold is 2/3: the QSE conjecture of Ducuara, Susa and Skrzypczyk (arXiv:2406.03945v1, Section II, p. 3) and extensions of Milne et al. (2014), Mukherjee, Patro and Ganguly (2021), and Morelli et al. (2023)"
+  },
+  "version": 3,
+  "work": "ducuara-susa-skrzypczyk-2024-f3-steering-ellipsoid-threshold"
+}

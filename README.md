@@ -31,3 +31,43 @@ Haobo Ma, Wenlin Zhang (2026). The F3 threshold is 2/3: the QSE conjecture of Du
 ## Contributions
 
 Original authors are listed above. Formalization contributors and attribution are retained in `formalization/nodes.json`; repository pull requests do not confer verification or credit. Submit formalization attempts through the Mathesis attempt path described in [CONTRIBUTING.md](CONTRIBUTING.md).
+
+<!-- Mathesis generated repository guide; refresh with paper.py front. -->
+
+## Reading and materials
+
+[Paper site](https://papers.trureturing.org/ducuara-susa-skrzypczyk-2024-f3-steering-ellipsoid-threshold/) · [Frozen PDF](paper.pdf) · [Citation](CITATION.cff)
+
+[中文阅读](https://papers.trureturing.org/ducuara-susa-skrzypczyk-2024-f3-steering-ellipsoid-threshold/ducuara-susa-skrzypczyk-2024-f3-steering-ellipsoid-threshold/zh/) · [Read in English](https://papers.trureturing.org/ducuara-susa-skrzypczyk-2024-f3-steering-ellipsoid-threshold/ducuara-susa-skrzypczyk-2024-f3-steering-ellipsoid-threshold/en/)
+
+[Slides](https://papers.trureturing.org/ducuara-susa-skrzypczyk-2024-f3-steering-ellipsoid-threshold/ducuara-susa-skrzypczyk-2024-f3-steering-ellipsoid-threshold/slides/) ([sources](books/ducuara-susa-skrzypczyk-2024-f3-steering-ellipsoid-threshold/slides/)) · [Videos](https://papers.trureturing.org/ducuara-susa-skrzypczyk-2024-f3-steering-ellipsoid-threshold/ducuara-susa-skrzypczyk-2024-f3-steering-ellipsoid-threshold/films/) ([sources](books/ducuara-susa-skrzypczyk-2024-f3-steering-ellipsoid-threshold/films/))
+
+These are publication routes; available built materials are inventoried in [mathesis-materials.json](https://papers.trureturing.org/ducuara-susa-skrzypczyk-2024-f3-steering-ellipsoid-threshold/mathesis-materials.json).
+
+## Book and formalization
+
+Catalog formalization status above is separate from the statement comparisons below. A nearby declaration does not verify the complete written result.
+
+| Book result | Comparison with formal base | Compared declaration |
+|---|---|---|
+| `f3-threshold` | same | `D5/S3/Quantum/Contextuality/SteeringEllipsoidFThreeThreshold.result` |
+| `canonical-bounds` | variant | `D5/S3/Quantum/Entanglement/SteeringEllipsoidFullyEntangledFraction.canonical_bound` |
+| `companions` | variant | `D5/S3/Quantum/Entanglement/SteeringEllipsoidCHSH.result` |
+| `filter-thresholds` | variant | `D5/S3/Quantum/Contextuality/SteeringEllipsoidFThreeThreshold.result` |
+| `filter-energy` | none | — |
+| `singlet-optimum` | none | — |
+| `asymmetric-optima` | none | — |
+| `symmetric-region` | none | — |
+
+Book stage: **complete**; 0 pending claims. [Statement comparisons](.mathesis/review.json).
+
+## Repository map
+
+| Zone | Location |
+|---|---|
+| Paper record | `paper.json`, `CITATION.cff`, `paper.pdf`, `manuscript/`, `formalization/nodes.json`, `LICENSES/`, `.mathesis/` |
+| Content | `books/ducuara-susa-skrzypczyk-2024-f3-steering-ellipsoid-threshold/`: Chinese/English text, figures, visualizations, videos, slides, assets |
+| Machinery | Upstream and layer managed paths; update with `tbook template update` |
+| Repository front | This README, changelog, contribution guide, licence, project/site/pin configuration, `template.d/` |
+
+See [the enforced layout](docs/layer-mathesis/LAYOUT.md). Preparation run records and built outputs stay outside the committed tree.

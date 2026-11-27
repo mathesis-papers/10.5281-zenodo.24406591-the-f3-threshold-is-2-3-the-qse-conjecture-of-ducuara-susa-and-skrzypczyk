@@ -1,0 +1,25 @@
+{
+  "schema": "mathesis.collection-history.v1",
+  "sha256": {
+    "versions/v3/.mathesis/generated.json": "933b8a3afe1456e08f7fb252f1aec67d5f86a46817e4c6b59dc12452fc98757d",
+    "versions/v3/CHANGELOG.md": "9b207a1f4f21b5462df8b766f4f5ada7978cbca6f3e6076043df1b818c4311a4",
+    "versions/v3/CITATION.cff": "a8b734402985f6f19cfeafc6dc6731a105e2c072ea8c3d52b3b17caaa650aa24",
+    "versions/v3/CONTRIBUTING.md": "fafd66e63160b2a88f433af56d2af2b0f7bf6ed2fd417d46b54446ce07c627ff",
+    "versions/v3/LICENSES/CC-BY-4.0.txt": "58230517b7895aa219ff46a6ed63e67057a1582fb9ea054b16728a8c13525650",
+    "versions/v3/README.md": "588d4b5b2f7f13c69adcbb70d056fa37a92e7b1d88159e7ce0eecd54f1cc5538",
+    "versions/v3/formalization/nodes.json": "dbd39a14318922b7c111891c09733e99588672beebefa913353a75736f174b79",
+    "versions/v3/manuscript/README.md": "835a42cc9c67cd27307acce1e75f6a83a3722f38120a1bb7b3074a5db5664bc6",
+    "versions/v3/manuscript/metadata.json": "3b4996380eab47147d693e53bdd24f473e999bb0f26f36216ed16559c7b4d583",
+    "versions/v3/manuscript/note.tex": "47a781108834b4c70691b69da7e647a0f2e972c7cce264656571dc735423b844",
+    "versions/v3/manuscript/requirements.txt": "25f9f1fb1988b230147a1d3092d34e09c069eb7a6c6d6df46b3973b9f2d36efc",
+    "versions/v3/manuscript/sibling-verification.json": "e3bd731a5db90d1924855bc5d0844db6d381e2dbf00e74aa92eef849f8d5595e",
+    "versions/v3/manuscript/verification.json": "4da8f6c229035533bcbda2bee1fd7d981a7b55f3a21c41e31dd63e0e576f0f99",
+    "versions/v3/manuscript/verify-siblings.py": "b231953e0bf8d3da4d681ae9ef0f5e70d4c5bbf0e0364d1fa8557f6166974109",
+    "versions/v3/manuscript/verify.py": "e959c99f896a0e566477d65abfc7b6c154252d1ad3fd7e7664a8f14c538e021e",
+    "versions/v3/paper.json": "59112eb6672c2f7d70abb1540e0fcf14ceac527ae1d3dce8c9f31dab44e88a4e",
+    "versions/v3/paper.pdf": "ec308b3832f17b66f325e76830f68c4ebab92644d24fb4e8c59a718d794f432f",
+    "versions/v3/source.archive": "7c9e8171ea43b9a513db3933b4fc81a65340327a5a4033dfae4aefa84c3af6c2"
+  },
+  "source_commit": "8ddc1827ce44d4db538d23c72246613edef4cf3f",
+  "work": "ducuara-susa-skrzypczyk-2024-f3-steering-ellipsoid-threshold"
+}

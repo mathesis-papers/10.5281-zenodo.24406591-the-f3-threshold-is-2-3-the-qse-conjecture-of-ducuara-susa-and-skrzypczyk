@@ -1,0 +1,27 @@
+{
+  "duration": "1:13",
+  "id": "001-steering-threshold",
+  "lean": [
+    "D5/S3/Quantum/Contextuality/SteeringEllipsoidFThreeThreshold.result"
+  ],
+  "narration": {
+    "engine": "Kokoro-82M v1.0 (onnx)",
+    "language": "en",
+    "voice": "af_heart"
+  },
+  "outputs": {
+    "cover": "ducuara-susa-skrzypczyk-2024-f3-steering-ellipsoid-threshold_001_cover.jpg",
+    "narrated_720p": "ducuara-susa-skrzypczyk-2024-f3-steering-ellipsoid-threshold_001_720p_narrated.mp4"
+  },
+  "publication_basis": "pinned",
+  "released": "2026-11-24",
+  "resolution": "1280x720@30",
+  "style": "trureturing cyberpunk · deterministic canvas",
+  "subject": "https://github.com/the-omega-institute/trureturing",
+  "subtitles": [
+    "zh",
+    "en"
+  ],
+  "title": "The two-thirds steering threshold",
+  "title_zh": "三设置量子导引的三分之二门槛"
+}
