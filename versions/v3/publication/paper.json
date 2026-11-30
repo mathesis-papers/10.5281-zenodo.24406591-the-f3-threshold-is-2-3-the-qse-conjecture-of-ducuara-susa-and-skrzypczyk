@@ -1,0 +1,69 @@
+{
+  "files": {
+    "pdf": {
+      "bytes": 121044,
+      "matches_public": true,
+      "path": "paper.pdf",
+      "public_sha256": "ec308b3832f17b66f325e76830f68c4ebab92644d24fb4e8c59a718d794f432f",
+      "sha256": "ec308b3832f17b66f325e76830f68c4ebab92644d24fb4e8c59a718d794f432f"
+    },
+    "source": {
+      "bytes": 25280,
+      "matches_public": true,
+      "path": "source.archive",
+      "public_sha256": "7c9e8171ea43b9a513db3933b4fc81a65340327a5a4033dfae4aefa84c3af6c2",
+      "sha256": "7c9e8171ea43b9a513db3933b4fc81a65340327a5a4033dfae4aefa84c3af6c2"
+    }
+  },
+  "source_identity": "Mathesis public projection",
+  "work": {
+    "abstract_text": "Extending the canonical-state bounds of Milne et al. (2014) and Morelli et al. (2023) and the filtering examples of Mukherjee, Patro and Ganguly (2021), we prove the F3 part of the QSE conjecture of Ducuara, Susa and Skrzypczyk (2024), arXiv:2406.03945v1, Section II, p. 3, by establishing F3(rho) <= max(sqrt(3(1-c_B)), 1) for every two-qubit state, where c_B is the length of Bob's steering-ellipsoid centre. Every 0 <= c_B < 2/3 occurs for a state with F3 > 1, so the exact violation threshold is 2/3, rather than the reported numerical estimate 0.66. The bound follows from a purity estimate after marginal whitening and three positive spin-flip overlaps. It makes the one-sided filtering criterion of their Result 2 unconditional at the corrected threshold. We determine the full one-sided optimum for their quasi-distillable family, certify their other two example families, and derive the sharp companion CHSH and fully entangled fraction bounds conjectured by Milne et al. (2014), Section V, Conjectures 1-2.",
+    "authors": [
+      {
+        "affiliation": "ChronoAI Pte Ltd, Singapore",
+        "name": "Haobo Ma"
+      },
+      {
+        "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+        "name": "Wenlin Zhang"
+      }
+    ],
+    "concept_doi": "10.5281/zenodo.24406591",
+    "current_version": 3,
+    "doi": "10.5281/zenodo.24406592",
+    "kind": "note",
+    "lean_source": {
+      "revision": "5a1fca9e717166d9d52651194f897dda2b9ff37f",
+      "url": "https://github.com/the-omega-institute/trureturing/blob/5a1fca9e717166d9d52651194f897dda2b9ff37f/D5/S3/Quantum/Contextuality/SteeringEllipsoidFThreeThreshold.lean"
+    },
+    "license": "CC-BY-4.0",
+    "msc": [],
+    "pdf": {
+      "bytes": 121044,
+      "sha256": "ec308b3832f17b66f325e76830f68c4ebab92644d24fb4e8c59a718d794f432f",
+      "url": "/api/v1/collected-papers/ducuara-susa-skrzypczyk-2024-f3-steering-ellipsoid-threshold/files/pdf?version=3"
+    },
+    "previous_version": null,
+    "publication": "public",
+    "published_on": "2026-11-22T21:33:52.731656904Z",
+    "record": "ducuara-susa-skrzypczyk-2024-f3-steering-ellipsoid-threshold",
+    "repository_name": "ducuara-susa-skrzypczyk-2024-f3-steering-ellipsoid-threshold",
+    "source": {
+      "bytes": 25280,
+      "sha256": "7c9e8171ea43b9a513db3933b4fc81a65340327a5a4033dfae4aefa84c3af6c2",
+      "url": "/api/v1/collected-papers/ducuara-susa-skrzypczyk-2024-f3-steering-ellipsoid-threshold/files/source?version=3"
+    },
+    "title": "The F3 threshold is 2/3: the QSE conjecture of Ducuara, Susa and Skrzypczyk (arXiv:2406.03945v1, Section II, p. 3) and extensions of Milne et al. (2014), Mukherjee, Patro and Ganguly (2021), and Morelli et al. (2023)",
+    "versions": [
+      {
+        "changelog": null,
+        "previous_version": null,
+        "published_on": "2026-11-22T21:33:52.731656904Z",
+        "revision": "3",
+        "version": 3,
+        "version_label": null
+      }
+    ],
+    "work": "ducuara-susa-skrzypczyk-2024-f3-steering-ellipsoid-threshold"
+  }
+}
