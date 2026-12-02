@@ -38,15 +38,15 @@ Mathesis aggregates paper targets and existing shared requests in one task pool 
 
 ## Reading and materials
 
-[Paper site](https://papers.trureturing.org/ducuara-susa-skrzypczyk-2024-f3-steering-ellipsoid-threshold/) · [Frozen PDF](paper.pdf) · [Citation](CITATION.cff)
+[Paper site](https://papers.trureturing.org/10.5281-zenodo.24406591-the-f3-threshold-is-2-3-the-qse-conjecture-of-ducuara-susa-and-skrzypczyk/) · [Frozen PDF](paper.pdf) · [Citation](CITATION.cff)
 
-[中文阅读](https://papers.trureturing.org/ducuara-susa-skrzypczyk-2024-f3-steering-ellipsoid-threshold/ducuara-susa-skrzypczyk-2024-f3-steering-ellipsoid-threshold/zh/) · [Read in English](https://papers.trureturing.org/ducuara-susa-skrzypczyk-2024-f3-steering-ellipsoid-threshold/ducuara-susa-skrzypczyk-2024-f3-steering-ellipsoid-threshold/en/)
+[中文阅读](https://papers.trureturing.org/10.5281-zenodo.24406591-the-f3-threshold-is-2-3-the-qse-conjecture-of-ducuara-susa-and-skrzypczyk/ducuara-susa-skrzypczyk-2024-f3-steering-ellipsoid-threshold/zh/) · [Read in English](https://papers.trureturing.org/10.5281-zenodo.24406591-the-f3-threshold-is-2-3-the-qse-conjecture-of-ducuara-susa-and-skrzypczyk/ducuara-susa-skrzypczyk-2024-f3-steering-ellipsoid-threshold/en/)
 
 [Proof contributions · 证明贡献](docs/layer-mathesis/CONTRIBUTE.md) · [Mathesis task pool · 总任务榜](https://mathesis-omega-research.apps.chrono-ai.fun/formalizations?view=list)
 
-[Slides](https://papers.trureturing.org/ducuara-susa-skrzypczyk-2024-f3-steering-ellipsoid-threshold/ducuara-susa-skrzypczyk-2024-f3-steering-ellipsoid-threshold/slides/) ([sources](books/ducuara-susa-skrzypczyk-2024-f3-steering-ellipsoid-threshold/slides/)) · [Videos](https://papers.trureturing.org/ducuara-susa-skrzypczyk-2024-f3-steering-ellipsoid-threshold/ducuara-susa-skrzypczyk-2024-f3-steering-ellipsoid-threshold/films/) ([sources](books/ducuara-susa-skrzypczyk-2024-f3-steering-ellipsoid-threshold/films/))
+[Slides](https://papers.trureturing.org/10.5281-zenodo.24406591-the-f3-threshold-is-2-3-the-qse-conjecture-of-ducuara-susa-and-skrzypczyk/ducuara-susa-skrzypczyk-2024-f3-steering-ellipsoid-threshold/slides/) ([sources](books/ducuara-susa-skrzypczyk-2024-f3-steering-ellipsoid-threshold/slides/)) · [Videos](https://papers.trureturing.org/10.5281-zenodo.24406591-the-f3-threshold-is-2-3-the-qse-conjecture-of-ducuara-susa-and-skrzypczyk/ducuara-susa-skrzypczyk-2024-f3-steering-ellipsoid-threshold/films/) ([sources](books/ducuara-susa-skrzypczyk-2024-f3-steering-ellipsoid-threshold/films/))
 
-These are publication routes; available built materials are inventoried in [mathesis-materials.json](https://papers.trureturing.org/ducuara-susa-skrzypczyk-2024-f3-steering-ellipsoid-threshold/mathesis-materials.json).
+These are publication routes; available built materials are inventoried in [mathesis-materials.json](https://papers.trureturing.org/10.5281-zenodo.24406591-the-f3-threshold-is-2-3-the-qse-conjecture-of-ducuara-susa-and-skrzypczyk/mathesis-materials.json).
 
 ## Book and formalization
 

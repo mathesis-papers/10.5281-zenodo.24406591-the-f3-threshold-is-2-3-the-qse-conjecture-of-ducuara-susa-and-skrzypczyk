@@ -1,6 +1,6 @@
 [site]
 repo = "mathesis-papers/ducuara-susa-skrzypczyk-2024-f3-steering-ellipsoid-threshold"
-base_url = "https://papers.trureturing.org/ducuara-susa-skrzypczyk-2024-f3-steering-ellipsoid-threshold/"
+base_url = "https://papers.trureturing.org/10.5281-zenodo.24406591-the-f3-threshold-is-2-3-the-qse-conjecture-of-ducuara-susa-and-skrzypczyk/"
 post_build = ["bash", "-c", '''if [ -f docs/layer-mathesis/mathesis ]; then exec bash docs/layer-mathesis/mathesis site; else printf '%s\n' 'Mathesis post-build skipped: layer launcher is absent from repository being built'; fi''']
 languages = ["zh", "en"]
 [site.title]
